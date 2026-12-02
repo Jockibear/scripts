@@ -1,0 +1,1 @@
+New-TransportRule -Name 'CxO-Fraud Detection' -Mode Enforce -SenderAddressLocation Envelope -SenderADAttributeContainsWords 'DisplayName:Janik Lüders', 'DisplayName:Janik Lueders', 'DisplayName:Janik' -ExceptIfFrom 'jocki01@1nwndt.onmicrosoft.com' -SetAuditSeverity 'Medium' -ModerateMessageByUser 'adm_lueders@jocki01.de'
